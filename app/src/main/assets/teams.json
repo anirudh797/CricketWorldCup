@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "name": "India",
+    "flag": "https://flagcdn.com/w320/in.png"
+  },
+  {
+    "id": 2,
+    "name": "Pakistan",
+    "flag": "https://flagcdn.com/w320/pk.png"
+  },
+  {
+    "id": 3,
+    "name": "Australia",
+    "flag": "https://flagcdn.com/w320/au.png"
+  },
+  {
+    "id": 4,
+    "name": "England",
+    "flag": "https://flagcdn.com/w320/gb.png"
+  },
+  {
+    "id": 5,
+    "name": "New Zealand",
+    "flag": "https://flagcdn.com/w320/nz.png"
+  },
+  {
+    "id": 6,
+    "name": "South Africa",
+    "flag": "https://flagcdn.com/w320/za.png"
+  },
+  {
+    "id": 7,
+    "name": "West Indies",
+    "flag": "https://flagcdn.com/w320/ai.png"
+  },
+  {
+    "id": 8,
+    "name": "Sri Lanka",
+    "flag": "https://flagcdn.com/w320/lk.png"
+  },
+  {
+    "id": 9,
+    "name": "Bangladesh",
+    "flag": "https://flagcdn.com/w320/bd.png"
+  },
+  {
+    "id": 10,
+    "name": "Afghanistan",
+    "flag": "https://flagcdn.com/w320/af.png"
+  }
+]
+
